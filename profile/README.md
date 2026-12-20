@@ -15,7 +15,7 @@ To add your server, put these lines in your server configuration:
 
 ```ini
 sv_master = 1
-sv_masterUrl = "masterlist.altvi.dpdns.org"
+sv_masterUrl = "masterlist.altvi.dpdns.org/heartbeat"
 ```
 
 That's it. Once the server starts, it will register itself with the masterlist using your network's public IP, making it visible to other players.
